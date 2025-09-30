@@ -1,0 +1,121 @@
+*{
+    text-decoration: none;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    color: white;
+    color: black;
+  
+}
+.logo{
+    font-family: serif;
+width: 1600px;
+margin: 0 auto;
+}
+
+h1{
+
+    font-weight: 400;
+    margin-bottom: 13px;
+    margin-top: 102px;
+    margin-left: 177px;
+    width: 912px;
+    font-size: 101px;
+}
+.asosiy-yozuv{
+    display: flex;
+    justify-content: center;
+    gap: 125px; 
+    margin-top: 209px;
+}
+h5{
+font-weight: 400;
+font-size: 40px;
+width: 820px;
+
+}
+
+
+.p2{
+    width: 296px;
+font-weight: 400;
+font-size: 24px;
+
+
+}
+
+
+h4{
+font-weight: 700;
+font-size: 28px;
+margin: 0 auto;
+    margin-top: 91px;
+    margin-bottom: 64px;
+    width: 378px;
+    font-family: serif;
+}
+
+.p1{
+   width: 620px;
+font-weight: 400;
+font-size: 24px;
+line-height: 154%;
+margin: 0 auto;
+margin-bottom: 127px;
+}
+
+.main-main2 p{
+    width: 296px;
+font-weight: 400;
+font-size: 24px;
+line-height: 154%;
+
+
+}
+
+.main{
+    gap: 19px;
+  display: flex;
+  justify-content: center;
+}
+.button{
+    width: 1600px;
+    display: flex;
+    justify-content: space-around;
+    margin: 0 auto;
+    margin-top: 208px;
+    background-color: black;
+    height: 442px;
+
+}
+.w2{
+     color: white;
+    font-size: 38.99px;
+}
+.w{
+     color: white;
+    font-size: 21.27px;
+}
+
+a{
+   
+   margin-top: ;
+}
+.butt{
+    line-height: 199%;
+    margin-top: 63px;
+}
+
+.buutt{
+    
+    background-color: black;
+}
+
+
+
+
+
+
+
